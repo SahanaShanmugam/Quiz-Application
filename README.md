@@ -3,6 +3,7 @@ QUIZ APPLICATION
 Mini Project Report
 Developed Using the C Programming Language
 Department: Artificial Intelligence and Data Science
+
 Academic Year: 2026–2027
 
 
